@@ -1,6 +1,6 @@
 # Mohammad Adeen Aslam
 
-I'm a final-year Honours Biology student at the **University of Waterloo** with a minor in Bioinformatics. I split my time between the microbiology lab and computational research. I'm especially interested in protein function, microbial physiology and innate immunity.
+I'm a final-year Honours Life Science student at the **University of Waterloo** with a minor in Biology. I split my time between the microbiology lab and computational research. I'm especially interested in protein function, microbial physiology and innate immunity.
 
 ## Selected research
 
