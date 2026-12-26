@@ -16,6 +16,6 @@ I used R and Python to compare 28 Bundibugyo virus genomes in a collaborative un
 
 At HeadFirst, I compared the sequences and 3D structures of two related proteins to assess whether an antibody might recognize both. I also investigated variation between replicate wells during assay development.
 
-### Ecological recovery in Sudbury lakes
+### [Ecological recovery in Sudbury lakes](https://github.com/AdeenAslam17/boreal-shield-lake-recovery)
 
 I analysed benthic invertebrate communities from three lakes in R and compared deep-water samples from two of them with a 1965 survey. I examined both the number of groups present and how evenly organisms were distributed among them, since a rise in richness can mask dominance by a single group.
