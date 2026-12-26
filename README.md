@@ -8,7 +8,7 @@ I'm a final-year Honours Life Science student at the **University of Waterloo** 
 
 At Waterloo, I study microbes that thrive at extreme temperatures. I use sequence alignments and hidden Markov models to identify conserved regions in protein families, then check whether predicted functions fit what we know about each organism's physiology.
 
-### Comparative genomics across three outbreaks
+### [Comparative genomics across three outbreaks](https://github.com/AdeenAslam17/Comparative-viral-genomics-analysis-across-three-outbreak-BDBV-isolates-)
 
 I used R and Python to compare 28 Bundibugyo virus genomes in a collaborative undergraduate project. I evaluated how strongly the evidence supported grouping samples by outbreak year and co-authored the project manuscript.
 
